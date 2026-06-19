@@ -68,6 +68,10 @@
 *.projdata
 *.tvsconfig
 *.dsk
+<<<<<<< HEAD
+=======
+*.dsv
+>>>>>>> 8ea3b73b71b6777091c6cc2c50d4be315cc06bbb
 
 # Delphi history and backups
 __history/

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 Property Tax Management System
 
 A comprehensive property tax management application developed for Grade 11 IT PAT, built with Delphi/Object Pascal.
@@ -303,3 +304,6 @@ Database: Microsoft Access
 ### 📄 License Information  
 
 MIT license
+=======
+# Property-Tax-Management-System
+>>>>>>> 8ea3b73b71b6777091c6cc2c50d4be315cc06bbb
